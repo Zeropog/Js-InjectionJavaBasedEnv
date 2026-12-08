@@ -9,10 +9,6 @@ function validateOrder(order) {
         errors.push("Customer ID is required");
     }
 
-    if(!order.orderId){
-    errors.push("Order Id is required");
-    }
-
     if (order.orderType === "MOVE" && !order.fromAddressId) {
         errors.push("From Address ID is required");
     }
